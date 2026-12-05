@@ -63,4 +63,65 @@ body {
     border-radius: 6px;
 }
 
-/* PARTE 2: */
+
+/* PARTE 2: SEÇÃO DE DESTAQUES */
+
+.secao-destaques {
+    padding: 30px 40px;
+    text-align: center;
+}
+
+.secao-destaques h2 {
+    color: #092146;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.container-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 280px;
+    height: 180px;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.card h3 {
+    color: #092146;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+}
+
+.card p {
+    color: #2b2620;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* PARTE 2: RODAPÉ */
+
+.rodape {
+    background-color: #092146;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.rodape h3 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+.rodape p {
+    font-size: 14px;
+    margin-bottom: 8px;
+}

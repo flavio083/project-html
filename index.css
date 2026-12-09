@@ -1,14 +1,14 @@
 body {
     margin: 0;
-    background-color: #2ea3b38f;
+    background-color: #F5F1E8;
     font-family: Arial, sans-serif;
     font-size: 16px;
     color: #2b2620;
 }
 
 .cabecalho {
-    background-color: #092146;
-    color: #fffffffa;
+    background-color: #123D35;
+    color: #ffffff;
     padding: 20px 40px;
     display: flex;
     justify-content: space-between;
@@ -26,7 +26,7 @@ body {
 }
 
 .menu a {
-    color: #fffffffa;
+    color: #ffffff;
     text-decoration: none;
     font-size: 16px;
     font-weight: bold;
@@ -46,7 +46,7 @@ body {
 }
 
 .caixa-principal h2 {
-    color: #092146;
+    color: #123D35;
     font-size: 22px;
     margin-top: 0;
 }
@@ -63,16 +63,13 @@ body {
     border-radius: 6px;
 }
 
-
-/* PARTE 2: SEÇÃO DE DESTAQUES */
-
 .secao-destaques {
     padding: 30px 40px;
     text-align: center;
 }
 
 .secao-destaques h2 {
-    color: #092146;
+    color: #123D35;
     font-size: 26px;
     margin-bottom: 25px;
 }
@@ -94,7 +91,7 @@ body {
 }
 
 .card h3 {
-    color: #092146;
+    color: #123D35;
     font-family: Arial, sans-serif;
     font-size: 19px;
 }
@@ -106,10 +103,8 @@ body {
     line-height: 1.5;
 }
 
-/* PARTE 2: RODAPÉ */
-
 .rodape {
-    background-color: #092146;
+    background-color: #123D35;
     color: #ffffff;
     text-align: center;
     padding: 25px;

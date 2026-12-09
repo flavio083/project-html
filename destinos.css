@@ -1,6 +1,3 @@
-
-/* Estilo geral da página */
-
 body {
     background-color: #F5F1E8;
     font-family: Arial, sans-serif;
@@ -8,16 +5,12 @@ body {
     padding: 0;
 }
 
-/* Cabeçalho */
-
 header {
     background-color: #123D35;
     color: white;
     padding: 25px;
     text-align: center;
 }
-
-/* Navegação */
 
 nav {
     display: flex;
@@ -34,7 +27,9 @@ nav a {
     font-weight: bold;
 }
 
-/* Tabela de destinos */
+nav a:hover {
+    color: #e6b34a;
+}
 
 .tabela-destinos {
     width: 90%;
@@ -70,8 +65,6 @@ nav a {
     background-color: #F5F1E8;
 }
 
-/* Parte 4 - Ranking e glossário */
-
 #trilhas {
     width: 90%;
     margin: 30px auto;
@@ -79,7 +72,7 @@ nav a {
 }
 
 #trilhas h2 {
-    color: #092146;
+    color: #123D35;
     text-align: center;
     font-size: 24px;
 }
@@ -102,7 +95,7 @@ nav a {
 }
 
 .ranking h3, .glossario h3 {
-    color: #092146;
+    color: #123D35;
     font-size: 18px;
 }
 
@@ -117,7 +110,7 @@ nav a {
 }
 
 .glossario dt {
-    color: #092146;
+    color: #123D35;
     font-size: 17px;
     margin-top: 15px;
 }
@@ -128,10 +121,9 @@ nav a {
     color: #333333;
 }
 
-/* Rodapé */
 
 .rodape-destinos {
-    background-color: #092146;
+    background-color: #123D35;
     color: white;
     text-align: center;
     padding: 20px;
@@ -148,4 +140,3 @@ nav a {
     font-size: 14px;
     margin: 5px;
 }
-

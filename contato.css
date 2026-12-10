@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    background-color: #F5F1E8;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #2b2620;
+}
+
+.cabecalho-contato {
+    background-color: #123D35;
+    color: #ffffff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho-contato h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.menu-contato {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-contato a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-contato a:hover {
+    color: #e6b34a;
+}
+
+.caixa-formulario {
+    background-color: #ffffff;
+    width: 600px;
+    height: 720px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.caixa-formulario h2 {
+    color: #123D35;
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.caixa-formulario p {
+    line-height: 1.5;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    color: #123D35;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #123D35;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background-color: #123D35;
+    color: #ffffff;
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e6b34a;
+    color: #123D35;
+}
+
+.rodape-contato {
+    background-color: #123D35;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.rodape-contato hr {
+    display: none;
+}
+
+.rodape-contato h6 {
+    font-size: 14px;
+    margin: 5px;
+}
+
+.rodape-contato p {
+    font-size: 14px;
+    margin: 5px;
+}

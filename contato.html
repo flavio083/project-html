@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <title>Descubra Paraíba - Indicar Local</title>
+    <link rel="stylesheet" href="contato.css">
 </head>
 <body>
 
-<header>
+<header class="cabecalho-contato">
     <h1>Indique um Ponto Turístico</h1>
-    <nav>
-        <a href="index.html">Página Inicial</a> |
-        <a href="destinos.html">Destinos</a> |
+    <nav class="menu-contato">
+        <a href="index.html">Página Inicial</a>
+        <a href="destinos.html">Destinos</a>
         <a href="contato.html">Sugerir Local</a>
     </nav>
 </header>
@@ -18,8 +19,8 @@
 <main>
 
     <section>
-        <h2>Formulário de Indicação</h2>
-        <div>
+        <div class="caixa-formulario">
+            <h2>Formulário de Indicação</h2>
             <p>
                 Conhece algum lugar incrível na Paraíba que ainda não
                 está em nosso site? Compartilhe sua sugestão conosco!
@@ -27,71 +28,30 @@
 
             <form action="#" method="post">
 
-                <div>
+                <div class="campo">
                     <label for="nome">Nome completo:</label>
-                    <input
-                            type="text"
-                            id="nome"
-                            name="nome"
-                            placeholder="Digite seu nome"
-                            required
-                    >
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
                 </div>
 
-                <br>
-
-                <div>
+                <div class="campo">
                     <label for="email">E-mail:</label>
-                    <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Digite seu e-mail"
-                            required
-                    >
+                    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
                 </div>
 
-                <br>
-
-                <div>
+                <div class="campo">
                     <label for="local">Nome do ponto turístico:</label>
-                    <input
-                            type="text"
-                            id="local"
-                            name="local"
-                            placeholder="Ex: Pedra da Boca"
-                            required
-                    >
+                    <input type="text" id="local" name="local" placeholder="Ex: Pedra da Boca" required>
                 </div>
 
-                <br>
-
-                <div>
+                <div class="campo">
                     <label for="cidade">Cidade:</label>
-                    <input
-                            type="text"
-                            id="cidade"
-                            name="cidade"
-                            placeholder="Ex: Araruna"
-                            required
-                    >
+                    <input type="text" id="cidade" name="cidade" placeholder="Ex: Araruna" required>
                 </div>
 
-                <br>
-
-                <div>
+                <div class="campo">
                     <label for="descricao">Descrição do local:</label>
-                    <textarea
-                            id="descricao"
-                            name="descricao"
-                            rows="5"
-                            cols="40"
-                            placeholder="Conte um pouco sobre esse lugar..."
-                            required
-                    ></textarea>
+                    <textarea id="descricao" name="descricao" rows="5" cols="40" placeholder="Conte um pouco sobre esse lugar..." required></textarea>
                 </div>
-
-                <br>
 
                 <button type="submit">Enviar indicação</button>
 
@@ -101,7 +61,7 @@
     </section>
 </main>
 
-<footer>
+<footer class="rodape-contato">
     <hr>
     <h6>Desenvolvido por: Flaviano, Pedro, Kaio, Paulo e João</h6>
     <p>&copy; 2026 Descubra Paraíba - Campina Grande, PB</p>
